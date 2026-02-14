@@ -1,0 +1,8 @@
+{
+  "name": "GeminiChat Pro",
+  "description": "A high-fidelity, real-time chat application featuring AI-powered summaries, video calling simulations, and a sleek modern UI inspired by WhatsApp and Telegram.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
